@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Namma Railu Buddy</string>
+    <string name="station_search_hint">Search for your station…</string>
+    <string name="platform_ping">Platform Ping</string>
+    <string name="coach_position">Coach Position</string>
+    <string name="destination_alarm">Destination Alarm</string>
+    <string name="confirm_platform">Confirm Platform</string>
+    <string name="set_alarm">Set Alarm</string>
+    <string name="stop_alarm">Stop Alarm</string>
+    <string name="alarm_active">Alarm is active</string>
+    <string name="alarm_triggered">You are near your destination!</string>
+    <string name="notification_channel_name">Destination Alarm</string>
+    <string name="notification_channel_desc">Alerts when you are near your destination station</string>
+</resources>

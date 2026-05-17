@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#FF1565C0</color>
+    <color name="primary_dark">#FF0D47A1</color>
+    <color name="accent">#FFFFAB00</color>
+    <color name="background_dark">#FF0A1128</color>
+    <color name="surface_dark">#FF1A2744</color>
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#FFB0BEC5</color>
+    <color name="green_confirm">#FF00C853</color>
+    <color name="red_alert">#FFFF1744</color>
+</resources>
